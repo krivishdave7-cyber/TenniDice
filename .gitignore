@@ -1,0 +1,66 @@
+# Unity regenerates these directories at the project root.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Ee]xported[Oo]bj/
+/[Ss]ysinfo.txt
+
+# Local editors and generated .NET project files, including Unity 6 .slnx files.
+/.vs/
+/.vscode/
+/.idea/
+/.gradle/
+/.vsconfig
+/*.sln
+/*.slnx
+/*.sln.DotSettings.user
+/*.slnx.DotSettings.user
+/*.csproj
+/*.csproj.*
+/*.unityproj
+/*.booproj
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.pdb
+/*.mdb
+/*.opendb
+/*.VC.db
+
+# Put Unity player builds in Build/ or Builds/. Keep source folders such
+# as Assets/Editor/Build/ and ProjectSettings/ in version control.
+/[Bb]uild/
+/[Bb]uilds/
+/[Bb]uild[Oo]utput/
+/[Bb]in/
+/[Oo]ut/
+/[Dd]ist/
+/[Aa]rtifacts/
+/*_Data/
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
+/MonoBleedingEdge/
+/UnityPlayer.dll
+/GameAssembly.dll
+/UnityCrashHandler*.exe
+/*.exe
+/*.app/
+/*.apk
+/*.aab
+/*.ipa
+/*.xcodeproj/
+/*.unitypackage
+/*.log
+
+# OS metadata.
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Preserve Unity asset identities, including folder metadata.
+!/Assets/**/*.meta
